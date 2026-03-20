@@ -1,0 +1,8 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "main": "summarize.js",
+  "dependencies": {
+    "openai": "^4.24.7"
+  }
+}
